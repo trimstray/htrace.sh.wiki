@@ -8,3 +8,4 @@
   * [Previews](https://github.com/trimstray/htrace.sh/wiki/Previews)
   * [Reports](https://github.com/trimstray/htrace.sh/wiki/Reports)
   * [Docker](https://github.com/trimstray/htrace.sh/wiki/Docker)
+  * [Issues](https://github.com/trimstray/htrace.sh/wiki/Issues)
