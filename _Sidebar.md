@@ -1,4 +1,6 @@
 ## **[hrace.sh](https://github.com/trimstray/htrace.sh/wiki)**
 
 * ### Main
-  * [Manual](https://github.com/trimstray/htrace.sh/wiki/Manual)
+  * [Introduction](https://github.com/trimstray/htrace.sh/wiki/Introduction)
+  * [Functions](https://github.com/trimstray/htrace.sh/wiki/Functions)
+  * [External tools](https://github.com/trimstray/htrace.sh/wiki/ExternalTools)
