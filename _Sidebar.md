@@ -5,3 +5,4 @@
   * [Functions](https://github.com/trimstray/htrace.sh/wiki/Functions)
   * [External tools](https://github.com/trimstray/htrace.sh/wiki/External-tools)
   * [Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)
+  * [Previews](https://github.com/trimstray/htrace.sh/wiki/Previews)
