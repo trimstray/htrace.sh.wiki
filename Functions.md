@@ -14,8 +14,8 @@ It is useful for:
 - **redirects analysis** (and follows it), e.g. to eliminate redirect loops
 - viewing and analyzing **response headers** for each request
   - try **bypassing cache**
-- viewing and analyzing response body for each request
-- setting HTTP request method and header(s)
+- viewing and analyzing response **body** for each request
+- setting HTTP request **method** and **header(s)**
 - checking **basic ssl** configuration
   - **validation** of the certificates (e.g. `date`, `cn`, `san`), checking **sni** and **verification** ssl connection
 - checking **extended ssl** configuration with **testssl.sh**
