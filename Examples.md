@@ -7,9 +7,10 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 ## POST method
 
 ```bash
-htrace.sh -d https://example.com -M "POST:aaa bbb ccc"
-                                     ^^^^ ^^^^^^^^^^^
-                                       |       |
-                                      /         \
-                                 POST method  POST method value
+htrace.sh -d https://example.com -h -M "POST:aaa bbb ccc"
+                                        ^^^^ ^^^^^^^^^^^
+                                          |       |
+                                         /         \
+                                    POST method  POST method
+                                                    value
 ```
