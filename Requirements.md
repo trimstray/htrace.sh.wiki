@@ -25,6 +25,8 @@ If you don't know how to install these tools and where they should be placed, pl
 
 ```bash
 brew install coreutils testssl ssllabs-scan jq nmap openssl gnu-getopt gnu-sed node composer
+
 npm install -g observatory-cli
+
 composer global require bramus/mixed-content-scan
 ```
