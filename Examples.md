@@ -3,3 +3,13 @@
 You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it and ask that it be added.
 
 ---
+
+## POST method
+
+```bash
+htrace.sh -d https://example.com -M "POST:aaa bbb ccc"
+                                     ^^^^ ^^^^^^^^^^^
+                                       |       |
+                                      /         \
+                                 POST method  POST method value
+```
