@@ -4,6 +4,12 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
+## Check redirects
+
+```bash
+htrace.sh -d https://example.com
+```
+
 ## POST method
 
 ```bash
