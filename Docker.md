@@ -18,5 +18,5 @@ docker build --rm -t htrace.sh -f Dockerfile .
 ### Run container
 
 ```bash
-docker run --rm -it --name htrace.sh htrace.sh -d http://nmap.org -s -h
+docker run --rm -it --name htrace.sh htrace.sh -u http://nmap.org -h
 ```
