@@ -23,4 +23,4 @@ It is useful for:
 - scanning domain using **Nmap NSE Library** (34 scripts)
 - scanning domain with external security tools: **Mozilla Observatory** and **SSL Labs API**
 
-  > Before use `htrace.sh` please see **[Requirements](#requirements)**.
+  > Before use `htrace.sh` please see **[Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)**.
