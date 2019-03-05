@@ -19,14 +19,7 @@ This tool working with:
 - **[testssl.sh](https://testssl.sh/)** (testing on 3.0rc3)
 - **[Nmap](https://nmap.org/)** (testing on 7.70)
 
-If you don't know how to install these tools and where they should be placed, please see in **[Dockerfile](https://github.com/trimstray/htrace.sh/blob/master/build/Dockerfile)** where exactly every step is described.
+If you don't know how to install these tools and where they should be placed, please see:
 
-### On MacOS
-
-```bash
-brew install coreutils testssl ssllabs-scan jq nmap openssl gnu-getopt gnu-sed node composer
-
-npm install -g observatory-cli
-
-composer global require bramus/mixed-content-scan
-```
+- **[Dockerfile](https://github.com/trimstray/htrace.sh/blob/master/build/Dockerfile)** - Alpine Linux
+- **[dependencies.sh](https://github.com/trimstray/htrace.sh/blob/master/dependencies.sh)** - at this moment only Debian/Ubuntu and MacOS support
