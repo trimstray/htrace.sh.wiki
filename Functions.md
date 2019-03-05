@@ -4,6 +4,8 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
+  > Before use `htrace.sh` please see **[Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)**.
+
 ## Functions
 
 It is useful for:
@@ -22,5 +24,3 @@ It is useful for:
 - scanning domain for **Mixed Content**
 - scanning domain using **Nmap NSE Library** (34 scripts)
 - scanning domain with external security tools: **Mozilla Observatory** and **SSL Labs API**
-
-  > Before use `htrace.sh` please see **[Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)**.
