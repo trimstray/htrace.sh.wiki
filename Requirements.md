@@ -13,6 +13,7 @@ This tool working with:
 - **[Curl](https://curl.haxx.se/)** with specific variables support (≥ 7.52.0)
 - **[OpenSSL](https://www.openssl.org/)** (testing on 1.1.0g/h)
 - **[jq](https://stedolan.github.io/jq/)** (testing on jq-1.5-1-a5b5cbe)
+- **[geoiplookup](https://www.linux.org/docs/man1/geoiplookup.html)** (testing on 1.6.9)
 - **[Mozilla Observatory](https://github.com/mozilla/http-observatory)** (testing on 0.7.1)
 - **[Ssllabs](https://github.com/ssllabs/ssllabs-scan)** (testing on v1.5.0)
 - **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** with **php-curl**
