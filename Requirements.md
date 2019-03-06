@@ -8,7 +8,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 This tool working with:
 
-- **GNU/Linux** (testing on Debian and CentOS)
+- **GNU/Linux** (testing on Debian and CentOS) or **MacOS**
 - **[Bash](https://www.gnu.org/software/bash/)** (testing on 4.4.19)
 - **[Curl](https://curl.haxx.se/)** with specific variables support (≥ 7.52.0)
 - **[OpenSSL](https://www.openssl.org/)** (testing on 1.1.0g/h)
