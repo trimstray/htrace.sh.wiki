@@ -8,7 +8,7 @@ In my daily work, I missed a tool with which I could test the configuration of d
 
 [`htrace.sh`](https://github.com/trimstray/htrace.sh) is a simple shell script to debugging http/https connection tracing, response headers and mixed-content. Scanning domain using Nmap NSE Library. Support external security tools: testssl.sh, Mozilla Observatory and SSL Labs API.
 
-It is useful for:
+This tool is useful for:
 
 - checking **properly domain configuration** (web servers/reverse proxies)
 - displaying basic **HTTP information** including **URLs, GeoIP, status codes** and **protocol info**
