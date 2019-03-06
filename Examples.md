@@ -32,3 +32,9 @@ htrace.sh -u https://example.com -h -M "POST:aaa bbb ccc"
                                     POST method  POST method
                                                     value
 ```
+
+## Scan SSL domain configuration
+
+```bash
+htrace.sh -u https://example.com --ssllabs --testssl
+```
