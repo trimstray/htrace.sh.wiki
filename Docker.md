@@ -11,12 +11,13 @@ The configuration is in the **build/Dockerfile**.
 ### Build image
 
 ```bash
-cd htrace.sh/build
-docker build --rm -t htrace.sh -f Dockerfile .
+# Go into the repository and build docker image
+cd htrace.sh && build/build.sh
 ```
 
 ### Run container
 
 ```bash
-docker run --rm -it --name htrace.sh htrace.sh -u http://nmap.org -h
+# Run the app
+docker run --rm -it --name htrace.sh htrace.sh -u https://nmap.org -s -h
 ```
