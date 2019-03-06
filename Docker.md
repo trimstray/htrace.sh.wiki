@@ -6,7 +6,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ## Docker
 
-The configuration is in the **build/Dockerfile**.
+The configuration is in the [build/Dockerfile](https://github.com/trimstray/htrace.sh/blob/master/build/Dockerfile).
 
 ### Build image
 
