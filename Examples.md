@@ -7,13 +7,13 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 ## Check redirects
 
 ```bash
-htrace.sh -d https://example.com
+htrace.sh -u https://example.com
 ```
 
 ## POST method
 
 ```bash
-htrace.sh -d https://example.com -h -M "POST:aaa bbb ccc"
+htrace.sh -u https://example.com -h -M "POST:aaa bbb ccc"
                                         ^^^^ ^^^^^^^^^^^
                                           |       |
                                          /         \
