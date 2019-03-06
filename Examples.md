@@ -10,7 +10,19 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 htrace.sh -u https://example.com
 ```
 
-## POST method
+## Show basic ssl info and response headers
+
+```bash
+htrace.sh -u https://example.com -s -h
+```
+
+## Show response body
+
+```bash
+htrace.sh -u https://example.com -b
+```
+
+## Set POST request method
 
 ```bash
 htrace.sh -u https://example.com -h -M "POST:aaa bbb ccc"
