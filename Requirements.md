@@ -16,7 +16,7 @@ This tool working with:
 - **[geoiplookup](https://www.linux.org/docs/man1/geoiplookup.html)** (testing on 1.6.9)
 - **[Mozilla Observatory](https://github.com/mozilla/http-observatory)** (testing on 0.7.1)
 - **[Ssllabs](https://github.com/ssllabs/ssllabs-scan)** (testing on v1.5.0)
-- **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** with **php-curl**
+- **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** with php-curl
 - **[testssl.sh](https://testssl.sh/)** (testing on 3.0rc3)
 - **[Nmap](https://nmap.org/)** (testing on 7.70)
 
