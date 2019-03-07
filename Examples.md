@@ -38,3 +38,9 @@ htrace.sh -u https://example.com -h -M "POST:aaa bbb ccc"
 ```bash
 htrace.sh -u https://example.com --ssllabs --testssl
 ```
+
+## Show and analyse HTTP response headers
+
+```bash
+htrace.sh -u https://example.com -h --observatory
+```
