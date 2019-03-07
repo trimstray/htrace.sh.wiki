@@ -1,5 +1,6 @@
 ### Basic
 
+  * [Main](https://github.com/trimstray/htrace.sh/wiki)
   * [Functions](https://github.com/trimstray/htrace.sh/wiki/Functions)
   * [Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)
   * [External tools](https://github.com/trimstray/htrace.sh/wiki/External-tools)
