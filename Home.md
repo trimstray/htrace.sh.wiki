@@ -4,9 +4,9 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
-`htrace.sh` is a simple shell script to debugging http/https connection tracing, response headers and mixed-content. Scanning domain using Nmap NSE Library.
+`htrace.sh` is a simple shell script to debugging http/https connection tracing, response headers and mixed-content.
 
-It also support external security tools: testssl.sh, Mozilla Observatory and SSL Labs API.
+It also support external security tools: testssl.sh, Mozilla Observatory,  SSL Labs API and Nmap NSE Library.
 
 <br>
 
