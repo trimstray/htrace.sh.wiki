@@ -1,5 +1,3 @@
-## **[hrace.sh](https://github.com/trimstray/htrace.sh/wiki)**
-
 ### Basic information
 
   * [Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)
