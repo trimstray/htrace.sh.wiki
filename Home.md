@@ -8,6 +8,8 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 It also support external security tools: testssl.sh, Mozilla Observatory and SSL Labs API.
 
+<br>
+
 <p align="center">
     <img src="https://github.com/trimstray/htrace.sh/blob/master/static/img/htrace.sh_preview.png"
         alt="Master">
