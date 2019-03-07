@@ -4,8 +4,6 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
-In my daily work, I missed a tool with which I could test the configuration of domains in a simple way. I used the tools available on the web, but each of them had some shortcomings.
-
 **htrace.sh** is a simple shell script to debugging http/https connection tracing, response headers and mixed-content. Scanning domain using Nmap NSE Library.
 
 It also support external security tools: testssl.sh, Mozilla Observatory and SSL Labs API.
