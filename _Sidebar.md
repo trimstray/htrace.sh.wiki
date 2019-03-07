@@ -1,4 +1,4 @@
-### Basic information
+### Basic
 
   * [Functions](https://github.com/trimstray/htrace.sh/wiki/Functions)
   * [Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)
