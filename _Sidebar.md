@@ -7,8 +7,8 @@
   * [Docker](https://github.com/trimstray/htrace.sh/wiki/Docker)
   * [Issues](https://github.com/trimstray/htrace.sh/wiki/Issues)
 
-### Examples
-  * [How to use](https://github.com/trimstray/htrace.sh/wiki/Examples)
+### How to use
+  * [Examples](https://github.com/trimstray/htrace.sh/wiki/Examples)
 
 ### Output
   * [Previews](https://github.com/trimstray/htrace.sh/wiki/Previews)
