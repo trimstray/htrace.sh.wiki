@@ -5,7 +5,7 @@
   * [Docker](https://github.com/trimstray/htrace.sh/wiki/Docker)
   * [Issues](https://github.com/trimstray/htrace.sh/wiki/Issues)
 
-### How to use
+### Usage
   * [Examples](https://github.com/trimstray/htrace.sh/wiki/Examples)
 
 ### Output
