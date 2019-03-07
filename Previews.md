@@ -6,7 +6,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ## Previews
 
-version: `v1.0.0`
+version: `v1.1.0`
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/trimstray/htrace.sh/master/static/img/htrace.sh_preview-01.png" width="35%"></img>
