@@ -10,7 +10,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 If you getting this error:
 
-```
+```bash
 not found in PATH: <...>
 ```
 
@@ -20,6 +20,15 @@ You should look here: **[#18](https://github.com/trimstray/htrace.sh/issues/18)*
 
 Set correct environment variable:
 
-```
+```bash
 export SSL_CERT_DIR=/path/to/ca/dir
+```
+
+#### `HTRACE_COLORS` not working properly
+
+These examples are properly:
+
+```bash
+export HTRACE_COLORS=off ; htrace.sh -u htrace.sh -u https://nmap.org -s -h
+sudo HTRACE_COLORS=off htrace.sh -u htrace.sh -u https://nmap.org -s -h
 ```
