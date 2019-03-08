@@ -11,7 +11,7 @@ The configuration is in the [Dockerfile](https://github.com/trimstray/htrace.sh/
 ### Build image
 
 ```bash
-# Go into the repository and build docker image
+# Go into directory and build docker image
 cd htrace.sh && build/build.sh
 ```
 
