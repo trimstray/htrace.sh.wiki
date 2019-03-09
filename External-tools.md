@@ -56,7 +56,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * ssl-enum-ciphers
   * whois-domain
   * whois-ip
-- **WhatWaf** - cli tool for testing web application firewalls and protection systems , working with `https`  
+- **WhatWaf** - cli tool for testing web application firewalls, working with `https`  
   include params: `-u \"$_host\" --ra --hide`
 
 When scanning for **mixed content** and with **Nmap scripting engine**, remember that it may take a long time before the entire site is checked. In addition, NSE scripts can generate a large number of requests.
