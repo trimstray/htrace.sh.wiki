@@ -22,3 +22,4 @@ This tool is useful for:
 - scanning domain for **Mixed Content**
 - scanning domain using **Nmap NSE Library** (34 scripts)
 - scanning domain with external security tools: **Mozilla Observatory** and **SSL Labs API**
+- detect and bypass web application firewalls with **WhatWaf**
