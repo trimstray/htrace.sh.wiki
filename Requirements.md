@@ -19,6 +19,7 @@ This tool working with:
 - **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** (testing on 2.8/2.9 with php-curl)
 - **[testssl.sh](https://testssl.sh/)** (testing on 3.0rc3)
 - **[Nmap](https://nmap.org/)** (testing on 7.70)
+- **[WhatWaf](https://github.com/Ekultek/WhatWaf)**
 
 If you don't know how to install these tools and where they should be placed, please see:
 
