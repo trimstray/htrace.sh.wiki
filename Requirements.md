@@ -14,11 +14,11 @@ This tool working with:
 - **[OpenSSL](https://www.openssl.org/)** (testing on 1.0.2g, 1.1.0g/h/j, 1.1.1a)
 - **[jq](https://stedolan.github.io/jq/)** (testing on jq-1.5-1-a5b5cbe)
 - **[mmdblookup](https://maxmind.github.io/libmaxminddb/mmdblookup.html)** (testing on 1.0.4/1.2.0)
+- **[testssl.sh](https://testssl.sh/)** (testing on 3.0rc3)
 - **[Mozilla Observatory](https://github.com/mozilla/http-observatory)** (testing on 0.7.1)
 - **[Ssllabs](https://github.com/ssllabs/ssllabs-scan)** (testing on v1.5.0)
 - **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** (testing on 2.8/2.9 with php-curl)
-- **[testssl.sh](https://testssl.sh/)** (testing on 3.0rc3)
-- **[Nmap](https://nmap.org/)** (testing on 7.70)
+- **[Nmap](https://nmap.org/)** + **[nse engine](https://nmap.org/book/nse.html)** (testing on 7.70)
 - **[WhatWaf](https://github.com/Ekultek/WhatWaf)**
 
 If you don't know how to install these tools and where they should be placed, please see:
