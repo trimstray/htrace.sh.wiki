@@ -63,4 +63,4 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 Warning:
 
-  > When scanning for **mixed content**, with **Nmap scripting engine** or **SubFinder**, remember that it may take a long time before the entire site/domain is checked. In addition, NSE scripts can generate a large number of requests.
+  > When scanning for **mixed content**, with **Nmap scripting engine**, **SubFinder** or **WhatWaf** remember that it may take a long time before the entire site/domain is checked. In addition, NSE scripts can generate a large number of requests.
