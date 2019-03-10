@@ -24,4 +24,4 @@ Several functions of this script:
 - analyze website with **Mozilla Observatory**
 - deep analysis of the ssl web server with **SSL Labs API**
 - detect and bypass web application firewalls with **WhatWaf**
-- enumerate subdomains of website with **Sublist3r**
+- enumerate subdomains of website with **SubFinder**
