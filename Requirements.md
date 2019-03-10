@@ -20,6 +20,7 @@ This tool working with:
 - **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** (testing on 2.8/2.9 with php-curl)
 - **[Nmap](https://nmap.org/)** + **[nse engine](https://nmap.org/book/nse.html)** (testing on 7.70)
 - **[WhatWaf](https://github.com/Ekultek/WhatWaf)**
+- **[SubFinder](https://github.com/subfinder/subfinder)**
 
 If you don't know how to install these tools and where they should be placed, please see:
 
