@@ -20,7 +20,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 - **mixed-content-scan** - cli tool for check HTTPS-enabled website for Mixed Content, working with `https`  
   include params: `-user-agent \"$_user_agent\" --no-check-certificate`
 
-- **Nmap NSE Library** - provide automated security scans with Nmap, working with `http` and `https`  
+- **Nmap NSE Library** - provide automated security scans with Nmap, working with `dns`, `http` and `https`  
   include scripts:
   * dns-brute
   * http-auth-finder
@@ -56,9 +56,9 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * ssl-enum-ciphers
   * whois-domain
   * whois-ip
-- **WhatWaf** - cli tool for testing web application firewalls and protection systems, working with `https`  
+- **WhatWaf** - cli tool for testing web application firewalls and protection systems, working with `http` and `https`  
   include params: `-u \"$_host\" --ra --hide`
-- **SubFinder** - cli tool for discovers valid subdomains for websites,  
+- **SubFinder** - cli tool for discovers valid subdomains for websites, working with `dns`  
   include params: `-d \"$_host\" --silent -t 10 -no-color | grep -v \"canceled\|error\|warning\|fail\|timeout\"`
 
 Warning:
