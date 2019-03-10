@@ -4,8 +4,6 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
-`htrace.sh` is a shell script for http/https troubleshooting and profiling. It's also a simple wrapper script around several open source security tools.
-
 Several functions of this script:
 
 - check **properly website/domain configuration** (web servers or reverse proxies)
