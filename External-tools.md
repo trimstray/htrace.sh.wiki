@@ -58,5 +58,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * whois-ip
 - **WhatWaf** - cli tool for testing web application firewalls and protection systems, working with `https`  
   include params: `-u \"$_host\" --ra --hide`
+- **SubFinder** - cli tool for discovers valid subdomains for websites,  
+  include params: `-d \"$_host\" --silent -t 10 -no-color | grep -v \"canceled\|error\|warning\|fail\|timeout\"`
 
-  > When scanning for **mixed content** and with **Nmap scripting engine**, remember that it may take a long time before the entire site is checked. In addition, NSE scripts can generate a large number of requests.
+  > When scanning for **mixed content**, with **Nmap scripting engine** or **SubFinder**, remember that it may take a long time before the entire site/domain is checked. In addition, NSE scripts can generate a large number of requests.
