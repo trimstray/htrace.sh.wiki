@@ -16,6 +16,7 @@ Several functions of this script:
 - view setting HTTP **request method** and **header(s)**
 - check **basic ssl** configuration
   - **validation** of the certificates (e.g. `date`, `cn`, `san`)
+  - check **Chain of Trust**
   - check **Server Name Indication**
   - **verification** ssl connection
 - test extended ssl configuration (protocols and ciphers) with **testssl.sh**
