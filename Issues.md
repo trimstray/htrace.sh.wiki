@@ -23,15 +23,3 @@ Set correct environment variable:
 ```bash
 export SSL_CERT_DIR=/path/to/ca/dir
 ```
-
-#### `HTRACE_COLORS` not working properly
-
-These examples are properly:
-
-```bash
-# 1)
-export HTRACE_COLORS=off ; htrace.sh -u htrace.sh -u https://nmap.org -s -h
-
-# 2)
-sudo HTRACE_COLORS=off htrace.sh -u htrace.sh -u https://nmap.org -s -h
-```
