@@ -8,9 +8,10 @@
 
 ### Usage
   * [Settings](https://github.com/trimstray/htrace.sh/wiki/Settings)
-  * [Examples](https://github.com/trimstray/htrace.sh/wiki/Examples)
+  * [One-liners](https://github.com/trimstray/htrace.sh/wiki/One-liners)
 
 ### Output
   * [Colors](https://github.com/trimstray/htrace.sh/wiki/Colors)
   * [Previews](https://github.com/trimstray/htrace.sh/wiki/Previews)
   * [Reports](https://github.com/trimstray/htrace.sh/wiki/Reports)
+  * [Examples](https://github.com/trimstray/htrace.sh/wiki/Examples)
