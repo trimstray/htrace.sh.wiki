@@ -10,5 +10,6 @@
   * [Examples](https://github.com/trimstray/htrace.sh/wiki/Examples)
 
 ### Output
+  * [Colors](https://github.com/trimstray/htrace.sh/wiki/Colors)
   * [Previews](https://github.com/trimstray/htrace.sh/wiki/Previews)
   * [Reports](https://github.com/trimstray/htrace.sh/wiki/Reports)
