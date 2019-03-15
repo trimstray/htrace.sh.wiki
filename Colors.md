@@ -12,6 +12,6 @@ Sometimes it is very useful to redirect the output to a file. Default `htrace.sh
 export HTRACE_COLORS=off ; htrace.sh -u htrace.sh -u https://nmap.org -s -h
 ```
 
-or edit `lib/settings` configuration file for keep changes persistent.
+or edit `src/settings` configuration file for keep changes persistent.
 
   > This option does not affect for external tools.
