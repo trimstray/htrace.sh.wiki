@@ -1,3 +1,3 @@
 <p align="center">
-    <code>htrace.sh 1.1.3</code>
+    <code>htrace.sh v1.1.3</code>
 </p>
