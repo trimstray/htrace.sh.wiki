@@ -7,6 +7,7 @@
   * [Issues](https://github.com/trimstray/htrace.sh/wiki/Issues)
 
 ### Usage
+  * [Settings](https://github.com/trimstray/htrace.sh/wiki/Settings)
   * [Examples](https://github.com/trimstray/htrace.sh/wiki/Examples)
 
 ### Output
