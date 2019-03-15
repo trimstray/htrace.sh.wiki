@@ -6,12 +6,14 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ### Output colors
 
-Sometimes it is very useful to redirect the output to a file. Default `htrace.sh` produces nonprintable characters (for colors). For disable them export `HTRACE_COLORS` variable:
+Sometimes it is very useful to redirect the output to a file. Default `htrace.sh` produces nonprintable characters (for colors).
+
+For disable them edit `HTRACE_COLORS` variable from `src/settings` configuration file:
 
 ```bash
-export HTRACE_COLORS=off ; htrace.sh -u htrace.sh -u https://nmap.org -s -h
+# Set output colors.
+# shellcheck disable=SC2034
+HTRACE_COLORS="on"
 ```
-
-or edit `src/settings` configuration file for keep changes persistent.
 
   > This option does not affect for external tools.
