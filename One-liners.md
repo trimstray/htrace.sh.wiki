@@ -36,7 +36,7 @@ htrace.sh -u https://example.com -h -M "POST:aaa bbb ccc"
 ## Pin a single request to a specified IP address
 
 ```bash
-htrace.sh -u https://example.com --resolve "xxx.xxx.xxx.xxx"
+htrace.sh -u https://example.com -h --resolve "xxx.xxx.xxx.xxx"
 ```
 
 ## Scan SSL domain configuration
