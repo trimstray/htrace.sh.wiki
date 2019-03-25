@@ -25,12 +25,11 @@ htrace.sh -u https://example.com -b
 ## Set POST request method
 
 ```bash
-htrace.sh -u https://example.com -h -M "POST:aaa bbb ccc"
-                                        ^^^^ ^^^^^^^^^^^
-                                          |       |
-                                         /         \
-                                    POST method  POST method
-                                                    value
+htrace.sh -u https://example.com -h -M "POST:'{"username":"xyz","password":"xyz"}'"
+                                        ^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                          |                   |
+                                         /                     \
+                                    POST method         POST method value
 ```
 
 ## Pin a single request to a specified IP address
