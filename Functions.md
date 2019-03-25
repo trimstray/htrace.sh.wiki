@@ -12,7 +12,7 @@ Several functions of this script:
 - **redirects analysis** (and follows it), e.g. to eliminate redirect loops
 - view and analyze **response headers** for each request
   - try **bypassing cache** (e.g Varnish Cache)
-- view and analyzing **response body** for each request
+- view and analyze **response body** for each request
 - view setting HTTP **request method** and **header(s)**
 - check **basic ssl** configuration
   - **validation** of the certificates (e.g. `date`, `cn`, `san`)
