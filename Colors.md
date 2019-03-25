@@ -13,7 +13,8 @@ For disable them edit `HTRACE_COLORS` variable from `config` configuration file:
 ```bash
 # Set output colors.
 # shellcheck disable=SC2034
-HTRACE_COLORS="off"
+#   - on, off
+HTRACE_COLORS="on
 ```
 
   > This option does not affect for external tools.
