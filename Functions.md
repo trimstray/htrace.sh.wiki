@@ -6,7 +6,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 Several functions of this script:
 
-- check **properly website/domain configuration** (web servers or reverse proxies)
+- check **website/domain configuration** (web servers or reverse proxies)
 - display basic information about HTTP/HTTPS protocols including **URLs, GeoIP, status codes and protocol version**
 - check **HTTP request latency** (`time_connect` and `time_total`)
 - **redirects analysis** (and follows it), e.g. to eliminate redirect loops
