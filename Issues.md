@@ -26,4 +26,4 @@ export SSL_CERT_DIR=/path/to/ca/dir
 
 #### Problems with 'Chain of Trust'
 
-Sometimes it is impossible to correctly resolve the certificate chain. Remember to set the correct path to the local certificate store (in the `src/settings` file) and to updated its contents.
+Sometimes it is impossible to correctly resolve the certificate chain. Remember to set the correct path to the local certificate store (in the `config` file) and to updated its contents.
