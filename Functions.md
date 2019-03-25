@@ -13,7 +13,7 @@ Several functions of this script:
 - view and analyze **response headers** for each request
   - try **bypassing cache** (e.g Varnish Cache)
 - view and analyze **response body** for each request
-- view setting HTTP **request method** and **header(s)**
+- view setting HTTP **request method** and **headers**
 - check **basic ssl** configuration
   - **validation** of the certificates (e.g. `date`, `cn`, `san`)
   - check the **Chain of Trust**
