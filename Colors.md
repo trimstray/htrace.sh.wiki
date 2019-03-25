@@ -14,7 +14,7 @@ For disable them edit `HTRACE_COLORS` variable from `config` configuration file:
 # Set output colors.
 # shellcheck disable=SC2034
 #   - on, off
-HTRACE_COLORS="on
+HTRACE_COLORS="off"
 ```
 
   > This option does not affect for external tools.
