@@ -18,3 +18,5 @@ HTRACE_COLORS="off"
 ```
 
   > This option does not affect for external tools.
+
+`htrace.sh` use this color scheme:
