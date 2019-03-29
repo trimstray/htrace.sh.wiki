@@ -20,3 +20,8 @@ HTRACE_COLORS="off"
   > This option does not affect for external tools.
 
 `htrace.sh` use this color scheme:
+
+<p align="center">
+    <img src="https://github.com/trimstray/htrace.sh/blob/master/static/img/htrace.sh-colors.png"
+        alt="Master">
+</p>
