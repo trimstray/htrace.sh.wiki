@@ -49,3 +49,16 @@ htrace.sh -u https://example.com --ssllabs --testssl
 ```bash
 htrace.sh -u https://example.com -h --observatory
 ```
+
+## Set credentials to access a URL
+
+```bash
+# Standard authentication:
+htrace.sh -u https://example.com -h --auth "basic:foo:bar"
+
+# Proxy authentication:
+htrace.sh -u https://example.com -h --auth "proxy:foo:bar"
+
+# Cookie authentication:
+htrace.sh -u https://example.com -h --auth "cookie:/tmp/example.com.cookie"
+```
