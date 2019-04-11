@@ -50,6 +50,12 @@ htrace.sh -u https://example.com --ssllabs --testssl
 htrace.sh -u https://example.com -h --observatory
 ```
 
+## Enumerate subdomains and perform zone transfer
+
+```bash
+htrace.sh -u https://example.com --dns
+```
+
 ## Set credentials to access a URL
 
 ```bash
