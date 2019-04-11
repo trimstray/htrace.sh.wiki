@@ -1,5 +1,8 @@
 ### Basic
-  * [Main](https://github.com/trimstray/htrace.sh/wiki)
+
+  * [GH Page](https://trimstray.github.io/htrace.sh/)
+  * [GH Repository](https://github.com/trimstray/htrace.sh/)
+  * [Wiki](https://github.com/trimstray/htrace.sh/wiki)
   * [Functions](https://github.com/trimstray/htrace.sh/wiki/Functions)
   * [Requirements](https://github.com/trimstray/htrace.sh/wiki/Requirements)
   * [External tools](https://github.com/trimstray/htrace.sh/wiki/External-tools)
