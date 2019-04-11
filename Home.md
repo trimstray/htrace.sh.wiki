@@ -7,6 +7,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 `htrace.sh` is a shell script for http/https troubleshooting and profiling. It's also a simple wrapper script around several open source security tools.
 
 <p align="center">
-    <img src="https://trimstray.github.io/htrace.sh/assets/img/logo.png"
-        alt="Logo">
+  <a href="https://github.com/trimstray/htrace.sh">
+    <img src="https://github.com/trimstray/htrace.sh/blob/master/static/img/htrace.sh_logo.png" alt="Master">
+  </a>
 </p>
