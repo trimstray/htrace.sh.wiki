@@ -68,3 +68,9 @@ htrace.sh -u https://example.com -h --auth "proxy:foo:bar"
 # Cookie authentication:
 htrace.sh -u https://example.com -h --auth "cookie:/tmp/example.com.cookie"
 ```
+
+## Set specific TLS version
+
+```bash
+htrace.sh -u https://example.com -s --tlsv 1.1
+```
