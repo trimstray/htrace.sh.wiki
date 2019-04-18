@@ -4,6 +4,19 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
+# Table of Contents
+
+- [Check redirects](#check-redirects)
+- [Show basic ssl info and response headers](#show-basic-ssl-info-and-response-headers)
+- [Show response body](#show-response-body)
+- [Set POST request method](#set-post-request-method)
+- [Pin a single request to a specified IP address](#pin-a-single-request-to-a-specified-ip-address)
+- [Scan SSL domain configuration](#scan-ssl-domain-configuration)
+- [Show and analyse HTTP response headers](#show-and-analyse-http-response-headers)
+- [Enumerate subdomains and perform zone transfer](#enumerate-subdomains-and-perform-zone-transfer)
+- [Set credentials to access a URL](#set-credentials-to-access-a-url)
+- [Set specific TLS version](#set-specific-tls-version)
+
 ## Check redirects
 
 ```bash
