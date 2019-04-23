@@ -8,6 +8,7 @@
   * [External tools](https://github.com/trimstray/htrace.sh/wiki/External-tools)
   * [Docker](https://github.com/trimstray/htrace.sh/wiki/Docker)
   * [Issues](https://github.com/trimstray/htrace.sh/wiki/Issues)
+  * [External](https://github.com/trimstray/htrace.sh/wiki/External)
 
 ### Usage
   * [Settings](https://github.com/trimstray/htrace.sh/wiki/Settings)
