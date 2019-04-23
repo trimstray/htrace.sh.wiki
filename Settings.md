@@ -4,7 +4,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 
 ---
 
-`htrace.sh` uses an simple file for configuration information (`config`):
+`htrace.sh` uses simple file (`config`) to configure the parameters and initial settings:
 
 ```bash
 # Set output colors.
