@@ -40,9 +40,9 @@ htrace.sh -u https://example.com -b
 ```bash
 htrace.sh -u https://example.com -h -M "POST:'{"username":"xyz","password":"xyz"}'"
                                         ^^^^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                                          |                   |
-                                         /                     \
-                                    POST method         POST method value
+                                         /                    \
+                                        /                      \
+                                   POST method          POST method value
 ```
 
 ## Pin a single request to a specified IP address
