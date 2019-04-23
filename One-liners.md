@@ -15,7 +15,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 - [Show and analyse HTTP response headers](#show-and-analyse-http-response-headers)
 - [Enumerate subdomains and perform zone transfer](#enumerate-subdomains-and-perform-zone-transfer)
 - [Set credentials to access a URL](#set-credentials-to-access-a-url)
-- [Set specific TLS version](#set-specific-tls-version)
+- [Set specific TLS version and Ciphersuite](#set-specific-tls-version-and-ciphersuite)
 
 ## Check redirects
 
@@ -82,8 +82,8 @@ htrace.sh -u https://example.com -h --auth "proxy:foo:bar"
 htrace.sh -u https://example.com -h --auth "cookie:/tmp/example.com.cookie"
 ```
 
-## Set specific TLS version
+## Set specific TLS version and Ciphersuite
 
 ```bash
-htrace.sh -u https://example.com -s --tlsv 1.1
+htrace.sh -u https://example.com -s --tlsv 1.1 --ciph "TLS_DHE_RSA_WITH_AES_256_CBC_SHA"
 ```
