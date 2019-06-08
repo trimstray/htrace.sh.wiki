@@ -9,7 +9,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 This tool working with:
 
 - **GNU/Linux** (testing on Debian 8/9, Ubuntu 18.x, CentOS 7) and **MacOS**
-- **[Bash](https://www.gnu.org/software/bash/)** (testing on 4.4.19)
+- **[Bash](https://www.gnu.org/software/bash/)** (testing on 4.3.30(1)-release , 4.3.48(1)-release)
 - **[Curl](https://curl.haxx.se/)** with specific variables support (≥ 7.52.0)
 - **[OpenSSL](https://www.openssl.org/)** (testing on 1.0.2g, 1.1.0g/h/j, 1.1.1a/b)
 - **[jq](https://stedolan.github.io/jq/)** (testing on jq-1.5-1-a5b5cbe)
