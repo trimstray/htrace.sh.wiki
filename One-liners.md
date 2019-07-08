@@ -13,6 +13,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 - [Pin a single request to a specified IP address](#pin-a-single-request-to-a-specified-ip-address)
 - [Scan SSL domain configuration](#scan-ssl-domain-configuration)
 - [Show and analyse HTTP response headers](#show-and-analyse-http-response-headers)
+- [Send one or multiple request headers](#send-one-or-multiple-request-headers)
 - [Enumerate subdomains and perform zone transfer](#enumerate-subdomains-and-perform-zone-transfer)
 - [Set credentials to access a URL](#set-credentials-to-access-a-url)
 - [Set specific TLS version and Ciphersuite](#set-specific-tls-version-and-ciphersuite)
@@ -61,6 +62,13 @@ htrace.sh -u https://example.com --ssllabs --testssl
 
 ```bash
 htrace.sh -u https://example.com -h --observatory
+```
+
+## Send one or multiple request headers
+
+```bash
+htrace.sh -u https://example.com -h -H 'Host: example.com'
+htrace.sh -u https://example.com -h -H 'Host: example.com ; x-debug-mode: true'
 ```
 
 ## Enumerate subdomains and perform zone transfer
