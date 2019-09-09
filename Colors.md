@@ -11,7 +11,7 @@ Sometimes it is very useful to redirect the output to a file. Default `htrace.sh
 `htrace.sh` use this color scheme:
 
 <p align="center">
-    <img src="https://github.com/trimstray/htrace.sh/blob/master/static/img/htrace.sh-colors.png"
+    <img src="https://github.com/trimstray/htrace.sh/blob/master/static/img/htrace.sh_colors.png"
         alt="Master">
 </p>
 
