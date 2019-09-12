@@ -18,3 +18,5 @@ HTRACE_COLORS="off"
 ```
 
   > This option does not affect for external tools.
+
+I recommend to use [deep](https://github.com/mbadolato/iTerm2-Color-Schemes#deep) color scheme of your terminal.
