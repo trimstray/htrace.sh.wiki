@@ -50,6 +50,7 @@ htrace.sh -u https://example.com -h -M "POST:'{"username":"xyz","password":"xyz"
 
 ```bash
 htrace.sh -u https://example.com -h --resolve "xxx.xxx.xxx.xxx"
+htrace.sh -u https://example.com -h --resolve "xxx.xxx.xxx.xxx:443"
 ```
 
 ## Scan SSL domain configuration
