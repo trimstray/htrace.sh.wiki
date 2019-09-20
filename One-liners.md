@@ -17,6 +17,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 - [Enumerate subdomains and perform zone transfer](#enumerate-subdomains-and-perform-zone-transfer)
 - [Set credentials to access a URL](#set-credentials-to-access-a-url)
 - [Set specific TLS version and Ciphersuite](#set-specific-tls-version-and-ciphersuite)
+- [Set path to the OpenSSL binary](#set-path-to-the-openssl-binary)
 
 ## Check redirects
 
@@ -95,4 +96,10 @@ htrace.sh -u https://example.com -h --auth "cookie:/tmp/example.com.cookie"
 
 ```bash
 htrace.sh -u https://example.com -s --tlsv 1.1 --ciph "TLS_DHE_RSA_WITH_AES_256_CBC_SHA"
+```
+
+## Set path to the OpenSSL binary
+
+```bash
+htrace.sh -u https://example.com -s --openssl /usr/bin/openssl-v1.1.1b
 ```
