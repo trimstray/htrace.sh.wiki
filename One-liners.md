@@ -7,13 +7,14 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 # Table of Contents
 
 - [Check redirects](#check-redirects)
-- [Show basic ssl info and response headers](#show-basic-ssl-info-and-response-headers)
+- [Show basic SSL configuration and response headers](#show-basic-ssl-configuration-and-response-headers)
+- [Show basic SSL configuration and enable SSL debug mode](#show-basic-ssl-configuration-and-enable-ssl-debug-mode)
 - [Show response body](#show-response-body)
 - [Set POST request method](#set-post-request-method)
 - [Pin a single request to a specified IP address](#pin-a-single-request-to-a-specified-ip-address)
 - [Scan SSL domain configuration](#scan-ssl-domain-configuration)
 - [Show and analyse HTTP response headers](#show-and-analyse-http-response-headers)
-- [Send one or multiple request headers](#send-one-or-multiple-request-headers)
+- [Send request headers](#send-request-headers)
 - [Enumerate subdomains and perform zone transfer](#enumerate-subdomains-and-perform-zone-transfer)
 - [Set credentials to access a URL](#set-credentials-to-access-a-url)
 - [Set specific TLS version and Ciphersuite](#set-specific-tls-version-and-ciphersuite)
@@ -25,10 +26,16 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 htrace.sh -u https://example.com
 ```
 
-## Show basic ssl info and response headers
+## Show basic SSL configuration and response headers
 
 ```bash
 htrace.sh -u https://example.com -s -h
+```
+
+## Show basic SSL configuration and enable SSL debug mode
+
+```bash
+htrace.sh -u https://example.com -s --ssl-debug
 ```
 
 ## Show response body
@@ -66,7 +73,7 @@ htrace.sh -u https://example.com --ssllabs --testssl
 htrace.sh -u https://example.com -h --observatory
 ```
 
-## Send one or multiple request headers
+## Send request headers
 
 ```bash
 htrace.sh -u https://example.com -h -H 'Host: example.com'
