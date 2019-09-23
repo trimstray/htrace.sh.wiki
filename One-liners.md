@@ -76,7 +76,9 @@ htrace.sh -u https://example.com -h --observatory
 ## Send request headers
 
 ```bash
+# One request header
 htrace.sh -u https://example.com -h -H 'Host: example.com'
+# Multiple request headers
 htrace.sh -u https://example.com -h -H 'Host: example.com ; x-debug-mode: true'
 ```
 
@@ -89,13 +91,13 @@ htrace.sh -u https://example.com --dns
 ## Set credentials to access a URL
 
 ```bash
-# Standard authentication:
+# Standard authentication
 htrace.sh -u https://example.com -h --auth "basic:foo:bar"
 
-# Proxy authentication:
+# Proxy authentication
 htrace.sh -u https://example.com -h --auth "proxy:foo:bar"
 
-# Cookie authentication:
+# Cookie authentication
 htrace.sh -u https://example.com -h --auth "cookie:/tmp/example.com.cookie"
 ```
 
