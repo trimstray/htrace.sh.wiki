@@ -56,8 +56,8 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * ssl-enum-ciphers
   * whois-domain
   * whois-ip
-- **WhatWaf** - cli tool for testing web application firewalls and protection systems, working with `http` and `https`  
-  include params: `-u \"$_host\" --ra --hide --threaded 10 | grep --color=never -E '(INFO|WARN|SUCCESS)'`
+- **wafw00f** - cli tool for testing web application firewalls and protection systems, working with `http` and `https`  
+  include params: `-v \"$_host\"`
 - **SubFinder** - cli tool for discovers valid subdomains for websites, working with `dns`  
   include params: `-d \"$_host\" --silent -t 10 -no-color | grep -v \"canceled\|error\|warning\|fail\|timeout\"`
 
