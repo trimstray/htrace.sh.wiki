@@ -19,7 +19,7 @@ This tool working with:
 - **[Ssllabs](https://github.com/ssllabs/ssllabs-scan)** (testing on v1.5.0)
 - **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** (testing on 2.8/2.9 with php-curl)
 - **[Nmap](https://nmap.org/)** + **[nse engine](https://nmap.org/book/nse.html)** (testing on 7.70)
-- **[WhatWaf](https://github.com/Ekultek/WhatWaf)**
+- **[wafw00f](https://github.com/EnableSecurity/wafw00f)**
 - **[SubFinder](https://github.com/subfinder/subfinder)**
 
 If you don't know how to install these tools and where they should be placed, please see:
