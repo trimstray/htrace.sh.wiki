@@ -57,7 +57,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * whois-domain
   * whois-ip
   * vulscan  
-  include NSE script params:
+  include scripts params:
   ```
   local _nmap_nse_scripts_args="dns-brute.domain=${_host},"
         _nmap_nse_scripts_args+="http-cross-domain-policy.domain-lookup=true,"
