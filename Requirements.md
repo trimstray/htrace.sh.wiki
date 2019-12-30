@@ -18,7 +18,7 @@ This tool working with:
 - **[Mozilla Observatory](https://github.com/mozilla/http-observatory)** (testing on 0.7.1)
 - **[Ssllabs](https://github.com/ssllabs/ssllabs-scan)** (testing on v1.5.0)
 - **[mixed-content-scan](https://github.com/bramus/mixed-content-scan)** (testing on 2.8/2.9 with php-curl)
-- **[Nmap](https://nmap.org/)** + **[nse engine](https://nmap.org/book/nse.html)** (testing on 7.70)
+- **[Nmap](https://nmap.org/)** + **[nse engine](https://nmap.org/book/nse.html)** + **[Vulscan](https://github.com/scipag/vulscan)** (testing on 7.70)
 - **[wafw00f](https://github.com/EnableSecurity/wafw00f)**
 - **[SubFinder](https://github.com/subfinder/subfinder)**
 - **[Nghttp2](https://nghttp2.org/)**
