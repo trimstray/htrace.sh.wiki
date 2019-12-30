@@ -17,6 +17,11 @@ HTRACE_COLORS="on"
 #   - <num>, auto
 MAX_WIDTH="auto"
 
+# Set path to the OpenSSL.
+# shellcheck disable=SC2034
+#   - /path/to/openssl
+HTRACE_SSL_BIN_PATH="$(command -v openssl)"
+
 # Set path to certificates.
 # shellcheck disable=SC2034
 #   - /path/to/certs
@@ -27,6 +32,16 @@ HTRACE_SSL_PATH="/etc/ssl/certs/"
 #   - on, off
 HIDE_SRC_IP="off"
 
+# Set random http user-agent.
+# shellcheck disable=SC2034
+#   - on, off
+HTTP_USER_AGENT="on"
+
+# Set random http referer.
+# shellcheck disable=SC2034
+#   - on, off
+HTTP_REFERER="off"
+
 # Set absolute path to cookie file.
 # shellcheck disable=SC2034
 #   - /path/to/cookie
@@ -35,10 +50,36 @@ HTRACE_COOKIE_PATH="/tmp/htrace.sh.cookie"
 # DNS server for remote dns requests.
 # shellcheck disable=SC2034
 #   - <ip-addr>
-DNS_SERVER="8.8.8.8"
+DNS_SERVER="1.1.1.1"
 
 # Type of zone transfer attack.
 # shellcheck disable=SC2034
 #   - passive, active, off
 ZONE_TRANSFER_TYPE="passive"
+
+# Testssl options.
+TESTSSL_OPT="--color 0 --quiet --protocols --cipher-per-proto --server-preference --server-defaults"
+
+# Mozilla Observatory options.
+OBSERVATORY_OPT="--format=report --rescan --zero --quiet"
+
+# SSLLabs options.
+SSLLABS_OPT="-quiet -grade"
+
+# Mixed-content options.
+MIXEDCONTENT_OPT="--format no-ansi --no-check-certificate | grep \"MCS.[E|W]\""
+
+# Nmap options.
+#   Note: without '-sV' some NSE scripts not working properly.
+NMAP_OPT="-sV"
+NMAP_SCRIPT_ARGS=""
+
+# Wafw00f options.
+WAFW00F_OPT="-v"
+
+# Subfinder options.
+SUBFINDER_OPT="--silent -t 10 | grep -v \"canceled\|error\|warning\|fail\|timeout\|NOTE\""
+
+# Nghttp2 options.
+NGHTTP2_OPT="-nu -v"
 ```
