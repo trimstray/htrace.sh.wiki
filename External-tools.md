@@ -56,7 +56,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * ssl-enum-ciphers
   * whois-domain
   * whois-ip
-  * vulscan
+  * vulscan  
   include NSE script params:
   ```
   local _nmap_nse_scripts_args="dns-brute.domain=${_host},"
