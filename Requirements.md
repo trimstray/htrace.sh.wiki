@@ -26,4 +26,4 @@ This tool working with:
 If you don't know how to install these tools and where they should be placed, please see:
 
 - **[Dockerfile](https://github.com/trimstray/htrace.sh/blob/master/build/Dockerfile)** - Alpine Linux
-- **[dependencies.sh](https://github.com/trimstray/htrace.sh/blob/master/dependencies.sh)** - at this moment only Debian/Ubuntu and MacOS support
+- **[dependencies.sh](https://github.com/trimstray/htrace.sh/blob/master/dependencies.sh)** - at this moment only Debian/Ubuntu, CentOS 7 and MacOS support
