@@ -21,6 +21,7 @@ This tool working with:
 - **[Nmap](https://nmap.org/)** + **[nse engine](https://nmap.org/book/nse.html)** (testing on 7.70)
 - **[wafw00f](https://github.com/EnableSecurity/wafw00f)**
 - **[SubFinder](https://github.com/subfinder/subfinder)**
+- **[Nghttp2](https://nghttp2.org/)**
 
 If you don't know how to install these tools and where they should be placed, please see:
 
