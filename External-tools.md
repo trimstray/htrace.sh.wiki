@@ -56,6 +56,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * ssl-enum-ciphers
   * whois-domain
   * whois-ip
+  * vulscan
 - **wafw00f** - cli tool for testing web application firewalls and protection systems, working with `http` and `https`  
   include params: `-v \"$_host\"`
 - **SubFinder** - cli tool for discovers valid subdomains for websites, working with `dns`  
