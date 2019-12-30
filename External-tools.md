@@ -68,7 +68,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 - **wafw00f** - cli tool for testing web application firewalls and protection systems, working with `http` and `https`  
   include params: `-v \"$_host\"`
 - **SubFinder** - cli tool for discovers valid subdomains for websites, working with `dns`  
-  include params: `-d \"$_host\" --silent -t 10 -no-color | grep -v \"canceled\|error\|warning\|fail\|timeout\"`
+  include params: `-d \"$_host\" --silent -t 10 | grep -v \"canceled\|error\|warning\|fail\|timeout\"`
 - **nghttp2** - cli tool for testing HTTP/2  
   include params: `-nu -v \"$_host\"`
 
