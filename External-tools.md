@@ -57,6 +57,14 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   * whois-domain
   * whois-ip
   * vulscan
+  include NSE script params:
+  ```
+  local _nmap_nse_scripts_args="dns-brute.domain=${_host},"
+        _nmap_nse_scripts_args+="http-cross-domain-policy.domain-lookup=true,"
+        _nmap_nse_scripts_args+="http-waf-detect.aggro,"
+        _nmap_nse_scripts_args+="http-waf-detect.detectBodyChanges,
+  ```
+
 - **wafw00f** - cli tool for testing web application firewalls and protection systems, working with `http` and `https`  
   include params: `-v \"$_host\"`
 - **SubFinder** - cli tool for discovers valid subdomains for websites, working with `dns`  
