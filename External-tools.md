@@ -60,6 +60,8 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
   include params: `-v \"$_host\"`
 - **SubFinder** - cli tool for discovers valid subdomains for websites, working with `dns`  
   include params: `-d \"$_host\" --silent -t 10 -no-color | grep -v \"canceled\|error\|warning\|fail\|timeout\"`
+- **nghttp2** - cli tool for testing HTTP/2  
+  include params: `-nu -v \"$_host\"`
 
 Warning:
 
