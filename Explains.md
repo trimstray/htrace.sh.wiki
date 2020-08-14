@@ -7,7 +7,6 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 ### Chain of Trust
 
 - `★` - specifies a server certificate that matches the CN field, so if your domain is `domain.com`, the CN value should also `domain.com` for the first certificate in the chain, (always gold/yellow/orange)
-- `!` - tell you about a mismatched certificate, the opposite of the above, (always red)
 - `✓` - show you correct relationship between certificates (always green)
 - `×` - determines where the problem with the chain is, the opposite of the above (always red)
 - `⊙` - the certificate is located in the local certificate store (gold/yellow/orange) or not (red)
