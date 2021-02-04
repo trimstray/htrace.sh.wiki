@@ -22,15 +22,27 @@ MAX_WIDTH="auto"
 #   - /path/to/openssl
 HTRACE_SSL_BIN_PATH="$(command -v openssl)"
 
-# Set path to certificates.
+# Set path to certificates (see: https://serverfault.com/a/722646)
 # shellcheck disable=SC2034
 #   - /path/to/certs
-HTRACE_SSL_PATH="/etc/ssl/certs/"
+# Ubuntu/Debian: /etc/ssl/certs/ca-certificates.crt
+# RHEL/CentOS: /etc/pki/tls/certs/ca-bundle.crt
+HTRACE_SSL_CERT_PATH=""
+
+# Check RootCA certificate in local CA store
+# shellcheck disable=SC2034
+#   - on, off
+HTRACE_SSL_CERT_CA_CHECK="off"
 
 # Hide source ip addresses from output.
 # shellcheck disable=SC2034
 #   - on, off
 HIDE_SRC_IP="off"
+
+# Set CURL timers.
+# shellcheck disable=SC2034
+#   - on, off
+CURL_TIMERS="off"
 
 # Set random http user-agent.
 # shellcheck disable=SC2034
