@@ -17,6 +17,7 @@ You can [file an issue](https://github.com/trimstray/htrace.sh/issues) about it 
 - [Send request headers](#send-request-headers)
 - [Enumerate subdomains and perform zone transfer](#enumerate-subdomains-and-perform-zone-transfer)
 - [Set credentials to access a URL](#set-credentials-to-access-a-url)
+- [Set specific HTTP version](#set-specific-http-version)
 - [Set specific TLS version and Ciphersuite](#set-specific-tls-version-and-ciphersuite)
 - [Set path to the OpenSSL binary](#set-path-to-the-openssl-binary)
 
@@ -99,6 +100,12 @@ htrace.sh -u https://example.com -h --auth "proxy:foo:bar"
 
 # Cookie authentication
 htrace.sh -u https://example.com -h --auth "cookie:/tmp/example.com.cookie"
+```
+
+## Set specific HTTP version
+
+```bash
+htrace.sh -u https://example.com --httpv 1.1
 ```
 
 ## Set specific TLS version and Ciphersuite
